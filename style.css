@@ -23,7 +23,8 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-
 .top a { color: var(--ink); text-decoration: none; }
 .top a:hover { text-decoration: underline; }
 .name { font-weight: 650; }
-nav { display: flex; gap: 1.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+nav a { white-space: nowrap; }
 
 .intro { padding-block: 4.5rem 5rem; }
 .role { margin: 0 0 1rem; color: var(--accent); font-weight: 600; }
@@ -54,6 +55,7 @@ li::marker { color: var(--accent); }
 footer { padding-block: 1.75rem; }
 
 @media (max-width: 46rem) {
+  nav { column-gap: .95rem; font-size: 1rem; }
   .intro { padding-block: 2.5rem 3.5rem; }
   section[id] { padding-bottom: 3.5rem; }
   .ways { padding-inline: 1.25rem; }
