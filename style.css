@@ -50,11 +50,24 @@ li { margin-bottom: .25rem; }
 li::marker { color: var(--accent); }
 .cta { display: inline-block; padding-block: .25rem; font-weight: 600; }
 
+.posts { list-style: none; padding: 0; }
+.posts li { margin: 0; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.posts a { font-size: 1.15rem; font-weight: 600; }
+.posts span { display: block; color: var(--soft); }
+
+.post { padding-block: 2.5rem 4rem; }
+.post h2 { margin: 2.25rem 0 .6rem; font-size: 1.3rem; }
+.post ul:not(.posts) { max-width: 38em; }
+aside { margin-block: 3rem 2rem; padding: 1.5rem 1.75rem; background: var(--wash); border-radius: 10px; }
+.post aside h2 { margin-top: 0; }
+aside p:last-child { margin-bottom: 0; }
+
 .email { font-size: clamp(1.2rem, 4vw, 1.6rem); font-weight: 600; overflow-wrap: anywhere; }
 .small, footer { color: var(--soft); font-size: .95rem; }
 footer { padding-block: 1.75rem; }
 
 @media (max-width: 46rem) {
+  .wide { display: none; }
   nav { column-gap: .95rem; font-size: 1rem; }
   .intro { padding-block: 2.5rem 3.5rem; }
   section[id] { padding-bottom: 3.5rem; }
