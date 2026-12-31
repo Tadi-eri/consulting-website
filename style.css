@@ -63,6 +63,7 @@ aside { margin-block: 3rem 2rem; padding: 1.5rem 1.75rem; background: var(--wash
 aside p:last-child { margin-bottom: 0; }
 
 .email { font-size: clamp(1.2rem, 4vw, 1.6rem); font-weight: 600; overflow-wrap: anywhere; }
+.tel { font-weight: 600; white-space: nowrap; }
 .small, footer { color: var(--soft); font-size: .95rem; }
 footer { padding-block: 1.75rem; }
 
